@@ -1,41 +1,41 @@
 {
   "schema_version": 1,
-  "official_version": "0.16.8",
-  "official_version_code": 421629,
-  "updated_at": "2026-11-26T21:51:33+00:00",
+  "official_version": "0.16.9",
+  "official_version_code": 431979,
+  "updated_at": "2026-12-03T02:51:45+00:00",
   "channels": {
     "official": {
       "url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
-      "size": 2067787714,
-      "version": "0.16.8",
-      "version_code": 421629,
+      "size": 2029257262,
+      "version": "0.16.9",
+      "version_code": 431979,
       "verified": true,
       "link_type": "download_page"
     },
     "bilibili": {
-      "url": "https://pkg.biligame.com/games/gy_0.16.8_20261111_043613_6175d.apk",
-      "size": 2071754216,
-      "version": "0.16.8",
+      "url": "https://pkg.biligame.com/games/gy_0.16.9_20261130_103436_f1609.apk",
+      "size": 2033257995,
+      "version": "0.16.9",
       "verified": false,
       "error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
     },
     "vivo": {
       "url": "https://appstore.vivo.com.cn/appinfo/downloadApkFile?id=2902164",
-      "size": 2042957810,
-      "version": "0.16.8",
+      "size": 2004440600,
+      "version": "0.16.9",
       "verified": true,
-      "browser_url": "https://apkwificdn1-v6dl.vivo.com.cn/appstore/developer/apk/20261110/202611102049339mqex.apk"
+      "browser_url": "https://apkwificdn1-v6dl.vivo.com.cn/appstore/developer/apk/20261126/202611261835222fmgz.apk"
     },
     "qq": {
-      "url": "https://imtt.dd.qq.com/sjy.00009/sjy.00002/16891/apk/39BF702356DDD6F9FDAECF20E91390AA.apk?fsname=com.tencent.tmgp.eyou.eygy_421629.apk",
-      "size": 2045550916,
-      "version": "0.16.8",
+      "url": "https://imtt.dd.qq.com/sjy.00009/sjy.00002/16891/apk/47BA8DFAC796387F0C8299F39BF844E5.apk?fsname=com.tencent.tmgp.eyou.eygy_431979.apk",
+      "size": 2007035476,
+      "version": "0.16.9",
       "verified": true
     },
     "4399": {
-      "url": "https://hot.yxhapk.com/aes/e9ec51c0ee4ee19ad4cf63e5384a3a5751d2b234f78f4d7adde9608aad307312157340abb0a91060ad70f607dcf3b276b35cadf91964131470bbeed80c3c43a0b207eb5105c1b3a45bf223d060d81beee98228e8eaed9764b45c5bcc570bb374",
-      "size": 2068745515,
-      "version_code": 421629,
+      "url": "https://hot.yxhapk.com/aes/80895505f259aebbe0e72ba0ffb5f14995c132f2c41f20934ab31c00726dbf7e08d473ae180eef38012939f191b01bd77bbb6f7f80a2135df7fbc622e48f80ddf022e34c6fe0e7d872508a8dfe343f74373b53d7bc5b89e35b624f0d5fb7681d",
+      "size": 2030336113,
+      "version_code": 431979,
       "headers": {
         "User-Agent": "4399GameCenter/9.7.0.44"
       },
@@ -47,28 +47,29 @@
       "version": "0.16.8",
       "version_code": 421629,
       "verified": false,
-      "error": "HTTP Error 424: Failed Dependency"
+      "error": "<urlopen error timed out>",
+      "stale": true
     },
     "huawei": {
-      "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/bf/bf1d0c87726544c0a8943a2a9f471195/com.netease.sky.huawei.2611102100.apk",
-      "size": 2044103467,
-      "version": "0.16.8",
-      "version_code": 421629,
+      "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/e0/e0ffe444be8e46d2924ef36f06a79913/com.netease.sky.huawei.2611262048.apk",
+      "size": 2005504465,
+      "version": "0.16.9",
+      "version_code": 431979,
       "verified": true,
       "dependencies": {
         "hms_core": {
-          "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/46/46d55bc0173448848cad39e9b77c38e3/com.huawei.hwid.2610131149.apk",
-          "size": 56701278,
-          "version": "6.16.4.362",
-          "version_code": 61604362,
+          "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/a3/a373c598a6d444189224697ac0bb6e93/com.huawei.hwid.2611301207.apk",
+          "size": 56713566,
+          "version": "6.16.4.372",
+          "version_code": 61604372,
           "verified": true
         }
       }
     },
     "honor": {
-      "url": "https://apppkg-default-drcn.hihonorcdn.com/apk/upload_2120137340537155584.apk",
-      "size": 2050217592,
-      "version_code": 421629,
+      "url": "https://apppkg-default-drcn.hihonorcdn.com/apk/upload_6b1ee73dc0ab429eb768a8e5d3a292d5.apk",
+      "size": 2011711527,
+      "version_code": 431979,
       "verified": true
     }
   },
