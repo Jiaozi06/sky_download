@@ -2,7 +2,8 @@ name: 更新光遇下载链接
 
 on:
   schedule:
-    - cron: '4,14,24,34,44,54 * * * *'
+    # UTC 02:30 = 北京时间每天 10:30
+    - cron: '30 2 * * *'
   workflow_dispatch:
     inputs:
       refresh_honor:
