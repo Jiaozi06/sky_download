@@ -20,7 +20,7 @@ DUMP = "/sdcard/sky-honor-window.xml"
 RECORD = re.compile(
     rf"mPkgName='{re.escape(PACKAGE)}', mVersionCode=(\d+),"
     r"[^\r\n]*?mTotalSize=(\d+),[^\r\n]*?mDownloadUrl='"
-    r"(https://apppkg-[a-z0-9-]+-drcn\.hihonorcdn\.com/apk/upload_\d+\.apk)'"
+    r"(https://apppkg-[a-z0-9-]+-drcn\.hihonorcdn\.com/apk/upload_[A-Za-z0-9_-]+\.apk)'"
 )
 
 
