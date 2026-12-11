@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "official_version": "0.16.9",
-  "official_version_code": 431979,
-  "updated_at": "2026-12-03T02:51:45+00:00",
+  "official_version": "0.17.0",
+  "official_version_code": 431999,
+  "updated_at": "2026-12-11T18:32:20+00:00",
   "channels": {
     "official": {
       "url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
-      "size": 2029257262,
-      "version": "0.16.9",
-      "version_code": 431979,
+      "size": 2029251001,
+      "version": "0.17.0",
+      "version_code": 431999,
       "verified": true,
       "link_type": "download_page"
     },
@@ -21,10 +21,10 @@
     },
     "vivo": {
       "url": "https://appstore.vivo.com.cn/appinfo/downloadApkFile?id=2902164",
-      "size": 2004440600,
-      "version": "0.16.9",
+      "size": 2004416130,
+      "version": "0.17.0",
       "verified": true,
-      "browser_url": "https://apkwificdn1-v6dl.vivo.com.cn/appstore/developer/apk/20261126/202611261835222fmgz.apk"
+      "browser_url": "https://apkwificdn1-v6dl.vivo.com.cn/appstore/developer/apk/20261210/2026121018083511dsw.apk"
     },
     "qq": {
       "url": "https://imtt.dd.qq.com/sjy.00009/sjy.00002/16891/apk/47BA8DFAC796387F0C8299F39BF844E5.apk?fsname=com.tencent.tmgp.eyou.eygy_431979.apk",
@@ -33,28 +33,27 @@
       "verified": true
     },
     "4399": {
-      "url": "https://hot.yxhapk.com/aes/80895505f259aebbe0e72ba0ffb5f14995c132f2c41f20934ab31c00726dbf7e08d473ae180eef38012939f191b01bd77bbb6f7f80a2135df7fbc622e48f80ddf022e34c6fe0e7d872508a8dfe343f74373b53d7bc5b89e35b624f0d5fb7681d",
-      "size": 2030336113,
-      "version_code": 431979,
+      "url": "https://hot.yxhapk.com/aes/794f6f78ec58428285f0a3465502895f777dd1ca03ca5307593dca7a7dadde937b6ebdbfa04ac30c6bda7edbccfc54fc982efff4bea01b1626b270ba3f40088dcd4a6452232c4c94f29a4e863cd2901c5a44056a90b8a71b8748adbb4652cdbf",
+      "size": 2030306868,
+      "version_code": 431999,
       "headers": {
         "User-Agent": "4399GameCenter/9.7.0.44"
       },
       "verified": true
     },
     "233": {
-      "url": "https://game0.233xyx.com/game/apk/normal/v0/com.netease.sky.meta/f5ea92f8be8523cf9e102e2080973e37.apk",
-      "size": 2056900989,
-      "version": "0.16.8",
-      "version_code": 421629,
+      "url": "https://game0.233xyx.com/game/apk/normal/v0/com.netease.sky.meta/508a17962998f501394c097d8ee3b301.apk",
+      "size": 2018375655,
+      "version": "0.17.0",
+      "version_code": 431999,
       "verified": false,
-      "error": "<urlopen error timed out>",
-      "stale": true
+      "error": "HTTP Error 424: Failed Dependency"
     },
     "huawei": {
-      "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/e0/e0ffe444be8e46d2924ef36f06a79913/com.netease.sky.huawei.2611262048.apk",
-      "size": 2005504465,
-      "version": "0.16.9",
-      "version_code": 431979,
+      "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/5e/5e2708ab0231431794294df413f874a9/com.netease.sky.huawei.2612101824.apk",
+      "size": 2005479165,
+      "version": "0.17.0",
+      "version_code": 431999,
       "verified": true,
       "dependencies": {
         "hms_core": {
@@ -62,7 +61,9 @@
           "size": 56713566,
           "version": "6.16.4.372",
           "version_code": 61604372,
-          "verified": true
+          "verified": false,
+          "stale": true,
+          "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
         }
       }
     },
