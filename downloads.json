@@ -2,7 +2,7 @@
   "schema_version": 1,
   "official_version": "0.17.0",
   "official_version_code": 431999,
-  "updated_at": "2026-12-11T18:32:20+00:00",
+  "updated_at": "2026-12-14T17:54:04+00:00",
   "channels": {
     "official": {
       "url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
@@ -68,9 +68,9 @@
       }
     },
     "honor": {
-      "url": "https://apppkg-default-drcn.hihonorcdn.com/apk/upload_6b1ee73dc0ab429eb768a8e5d3a292d5.apk",
-      "size": 2011711527,
-      "version_code": 431979,
+      "url": "https://apppkg-default-drcn.hihonorcdn.com/apk/upload_2130969556276092928.apk",
+      "size": 2011686929,
+      "version_code": 431999,
       "verified": true
     }
   },
