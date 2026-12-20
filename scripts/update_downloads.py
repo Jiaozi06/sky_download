@@ -12,6 +12,41 @@ from sky_channel_links import CHANNELS, OFFICIAL_URL, international_huawei, offi
 OUTPUT = Path(__file__).resolve().parents[1] / "downloads.json"
 GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.tgc.sky.android"
 MAINLAND_CHANNELS = [name for name in CHANNELS if name not in {"official", "international_huawei"}]
+TRACK_BUILD = {"bilibili", "233"}
+
+
+def channel_record(result, previous, code):
+    name = result["channel"]
+    if name in TRACK_BUILD and result.get("version_code", code) < code:
+        result.update(stale=True, verified=False, error=f"渠道构建 {result['version_code']} 落后于官服 {code}")
+    return record(result, previous)
+
+
+def retry_pending(channels, code):
+    def old(name):
+        if name == "hms_core":
+            return channels.get("huawei", {}).get("dependencies", {}).get(name, {})
+        return channels.get(name, {})
+
+    pending = [name for name in MAINLAND_CHANNELS
+               if not old(name).get("verified") or old(name).get("stale")
+               or (name in TRACK_BUILD and (old(name).get("version_code") or 0) < code)]
+    if not pending:
+        return
+    print("补查渠道：" + ", ".join(pending))
+    updated = dict(channels)
+    with ThreadPoolExecutor(max_workers=len(pending)) as pool:
+        results = {name: channel_record(result, old(name), code)
+                   for name, result in zip(pending, pool.map(resolve, pending))}
+    hms = results.pop("hms_core", None)
+    updated.update(results)
+    if "huawei" in results or hms is not None:
+        deps = dict(channels.get("huawei", {}).get("dependencies", {}))
+        if hms is not None:
+            deps["hms_core"] = hms
+        updated["huawei"] = {**updated.get("huawei", {}), "dependencies": deps}
+    if updated != channels:
+        return {"channels": updated}
 
 
 def record(result, previous):
@@ -34,7 +69,7 @@ def refresh_mainland(previous):
     old_code = previous.get("official_version_code", 0)
     if (current.version, current.version_code) == (old_version, old_code):
         print(f"网易官服 {current.version} ({current.version_code}) 未更新")
-        return
+        return retry_pending(previous["channels"], old_code)
     if current.version_code < old_code:
         print(f"忽略网易返回的较早构建 {current.version_code}，当前已发布 {old_code}")
         return
@@ -48,7 +83,7 @@ def refresh_mainland(previous):
             old = previous_channels.get(channel, {})
             if channel == "hms_core":
                 old = previous_channels.get("huawei", {}).get("dependencies", {}).get(channel, {})
-            results[channel] = record(result, old)
+            results[channel] = channel_record(result, old, current.version_code)
         official_record = record(official_probe.result(), {})
     # The signed CDN URL expires even if the build has not changed.
     official_record.update(url=OFFICIAL_URL, link_type="download_page")

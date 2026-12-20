@@ -7,7 +7,7 @@ import html
 import json
 import re
 import sys
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, build_opener, urlopen
 
@@ -61,10 +61,11 @@ def bilibili():
         {"Referer": "https://www.biligame.com/"},
     )
     row = reply.get("data", {})
-    if reply.get("code") != 0 or row.get("game_base_id") != 101661:
+    if (reply.get("code") != 0 or row.get("game_base_id") != 101661
+            or row.get("android_pkg_name") != "com.netease.sky.bilibili"):
         raise ValueError("哔哩哔哩没有返回《光·遇》条目")
     return Release(row["android_download_link"], row["android_game_version"], int(row["android_pkg_size"]),
-                   row.get("android_download_link2", ""))
+                   row.get("android_download_link2", ""), version_code=int(row["android_pkg_version"]))
 
 
 def vivo():
@@ -180,9 +181,16 @@ def resolve(channel, release=None):
     if release.headers:
         result["headers"] = release.headers
     failures = []
-    for url in filter(None, (release.url, release.fallback)):
+    for url in dict.fromkeys(filter(None, (release.url, release.fallback))):
         try:
             size = check_apk(url, release.size, release.headers)
+        except HTTPError as error:
+            with error:
+                message = str(error)
+                if channel == "233" and error.code == 424 and b"<Code>MirrorFailed</Code>" in error.read(1024):
+                    message += " (MirrorFailed)"
+            failures.append(f"{urlsplit(url).hostname}: {message}")
+            continue
         except (URLError, OSError, ValueError) as error:
             failures.append(str(error))
             continue

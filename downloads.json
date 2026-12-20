@@ -2,7 +2,7 @@
   "schema_version": 1,
   "official_version": "0.17.0",
   "official_version_code": 431999,
-  "updated_at": "2026-12-14T17:54:04+00:00",
+  "updated_at": "2026-12-20T02:42:14+00:00",
   "channels": {
     "official": {
       "url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
@@ -13,11 +13,11 @@
       "link_type": "download_page"
     },
     "bilibili": {
-      "url": "https://pkg.biligame.com/games/gy_0.16.9_20261130_103436_f1609.apk",
-      "size": 2033257995,
-      "version": "0.16.9",
-      "verified": false,
-      "error": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
+      "url": "https://pkg.biligame.com/games/gy_0.17.0_14_20261214_035129_68015.apk",
+      "size": 2033229323,
+      "version": "0.17.0",
+      "version_code": 431999,
+      "verified": true
     },
     "vivo": {
       "url": "https://appstore.vivo.com.cn/appinfo/downloadApkFile?id=2902164",
@@ -47,7 +47,7 @@
       "version": "0.17.0",
       "version_code": 431999,
       "verified": false,
-      "error": "HTTP Error 424: Failed Dependency"
+      "error": "game0.233xyx.com: HTTP Error 424: Failed Dependency (MirrorFailed)"
     },
     "huawei": {
       "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/5e/5e2708ab0231431794294df413f874a9/com.netease.sky.huawei.2612101824.apk",
@@ -61,9 +61,7 @@
           "size": 56713566,
           "version": "6.16.4.372",
           "version_code": 61604372,
-          "verified": false,
-          "stale": true,
-          "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+          "verified": true
         }
       }
     },
