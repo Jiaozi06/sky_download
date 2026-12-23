@@ -2,7 +2,7 @@
   "schema_version": 1,
   "official_version": "0.17.0",
   "official_version_code": 431999,
-  "updated_at": "2026-12-20T02:42:14+00:00",
+  "updated_at": "2026-12-23T09:00:19+00:00",
   "channels": {
     "official": {
       "url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
@@ -47,7 +47,8 @@
       "version": "0.17.0",
       "version_code": 431999,
       "verified": false,
-      "error": "game0.233xyx.com: HTTP Error 424: Failed Dependency (MirrorFailed)"
+      "error": "<urlopen error timed out>",
+      "stale": true
     },
     "huawei": {
       "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/5e/5e2708ab0231431794294df413f874a9/com.netease.sky.huawei.2612101824.apk",
