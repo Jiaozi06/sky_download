@@ -1,35 +1,36 @@
 {
   "schema_version": 1,
-  "official_version": "0.17.0",
-  "official_version_code": 431999,
-  "updated_at": "2026-12-28T10:07:58+00:00",
+  "official_version": "0.17.1",
+  "official_version_code": 433999,
+  "updated_at": "2026-12-30T09:44:32+00:00",
   "channels": {
     "official": {
       "url": "https://adl.netease.com/d/g/sky/c/gw?type=android",
-      "size": 2029251001,
-      "version": "0.17.0",
-      "version_code": 431999,
+      "size": 2035162616,
+      "version": "0.17.1",
+      "version_code": 433999,
       "verified": true,
       "link_type": "download_page"
     },
     "bilibili": {
-      "url": "https://pkg.biligame.com/games/gy_0.17.0_14_20261214_035129_68015.apk",
-      "size": 2033229323,
-      "version": "0.17.0",
-      "version_code": 431999,
-      "verified": true
+      "url": "https://pkg.biligame.com/games/gyzhbdgj_0.17.1_20261228_112109_85468.apk",
+      "size": 2037328678,
+      "version": "0.17.1",
+      "version_code": 433999,
+      "verified": false,
+      "error": "pkg.biligame.com: HTTP Error 403: Forbidden; pkgdl.biligame.net: HTTP Error 403: Forbidden"
     },
     "vivo": {
       "url": "https://appstore.vivo.com.cn/appinfo/downloadApkFile?id=2902164",
-      "size": 2004416130,
-      "version": "0.17.0",
+      "size": 2010281019,
+      "version": "0.17.1",
       "verified": true,
-      "browser_url": "https://apkwificdn1-v6dl.vivo.com.cn/appstore/developer/apk/20261210/2026121018083511dsw.apk"
+      "browser_url": "https://apkwificdn1-v6dl.vivo.com.cn/appstore/developer/apk/20261225/202612251018137l9jd.apk"
     },
     "qq": {
-      "url": "https://imtt.dd.qq.com/sjy.00009/sjy.00002/16891/apk/47BA8DFAC796387F0C8299F39BF844E5.apk?fsname=com.tencent.tmgp.eyou.eygy_431979.apk",
-      "size": 2007035476,
-      "version": "0.16.9",
+      "url": "https://imtt.dd.qq.com/sjy.00009/sjy.00002/16891/apk/20B2D2435C13D833599B0FB4074EAC20.apk?fsname=com.tencent.tmgp.eyou.eygy_433999.apk",
+      "size": 2012989625,
+      "version": "0.17.1",
       "verified": true
     },
     "4399": {
@@ -39,21 +40,23 @@
       "headers": {
         "User-Agent": "4399GameCenter/9.7.0.44"
       },
-      "verified": true
+      "verified": false,
+      "stale": true,
+      "error": "The read operation timed out"
     },
     "233": {
-      "url": "https://game0.233xyx.com/game/apk/normal/v0/com.netease.sky.meta/508a17962998f501394c097d8ee3b301.apk",
-      "size": 2018375655,
-      "version": "0.17.0",
-      "version_code": 431999,
+      "url": "https://game0.233xyx.com/game/apk/normal/v0/com.netease.sky.meta/8102239e262a8bb41181878d6d14bab1.apk",
+      "size": 2024262239,
+      "version": "0.17.1",
+      "version_code": 433999,
       "verified": false,
       "error": "game0.233xyx.com: HTTP Error 424: Failed Dependency (MirrorFailed)"
     },
     "huawei": {
-      "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/5e/5e2708ab0231431794294df413f874a9/com.netease.sky.huawei.2612101824.apk",
-      "size": 2005479165,
-      "version": "0.17.0",
-      "version_code": 431999,
+      "url": "https://store-drcn.hispace.dbankcloud.com/dl/appdl/application/apk/92/928fd61ad3194715b8402110dd6930a1/com.netease.sky.huawei.2612251045.apk",
+      "size": 2011382128,
+      "version": "0.17.1",
+      "version_code": 433999,
       "verified": true,
       "dependencies": {
         "hms_core": {
@@ -66,9 +69,9 @@
       }
     },
     "honor": {
-      "url": "https://apppkg-default-drcn.hihonorcdn.com/apk/upload_2130969556276092928.apk",
-      "size": 2011686929,
-      "version_code": 431999,
+      "url": "https://apppkg-default-drcn.hihonorcdn.com/apk/upload_2136288457302097920.apk",
+      "size": 2015427705,
+      "version_code": 433999,
       "verified": true
     }
   },
